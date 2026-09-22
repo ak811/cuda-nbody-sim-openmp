@@ -1,5 +1,4 @@
-# Parallel N Body Simulation  
-Sequential C++, OpenMP, and CUDA Implementations
+## O(N²) 2D N-body gravity in sequential C++, OpenMP, and CUDA, scaling to 100k bodies
 
 This project implements a simple N body simulation in three variants:
 
